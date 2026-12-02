@@ -9,3 +9,7 @@ playwright-report
 # Settings catalog snapshots use the Go generator's exact formatting.
 web/lib/settings-discovery/contract.generated.json
 web/lib/settings-discovery/profile-contract.generated.json
+
+# The npm copy of the SDK release record must stay byte-identical to the canonical
+# pluginsdk/sdk-release.json written by the release workflow (scripts/pluginsdk/sync-record.mjs --check).
+packages/plugin-sdk/sdk-release.json
