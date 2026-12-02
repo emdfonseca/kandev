@@ -1,0 +1,5 @@
+# Code owners for the emdfonseca/kandev fork (software factory, ADR-006).
+# Every path is owned by the human maintainer. "Require review from code owners" is
+# switched on in the main-gate ruleset once agents have their own GitHub identity;
+# until then this file documents ownership and routes review requests.
+* @emdfonseca
